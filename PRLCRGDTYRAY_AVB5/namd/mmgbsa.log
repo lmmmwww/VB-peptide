@@ -1,0 +1,34 @@
+# Project leader: Qifeng Bai, the official site of MolAICal: https://molaical.github.io or https://molaical.gitee.io #
+
+There is no suitable character encoding for reading! The default UTF-8 is used.
+Total run 1510 frames from complex.log.
+Average BOND: 2,330.3287
+Average ANGLE: 6,258.6248
+Average DIHED: 6,660.599
+Average IMPRP: 390.9178
+Average ELECT: -23,327.6443
+Average VDW: -2,661.0258
+###############################
+
+Total run 1510 frames from protein.log.
+Average BOND: 2,279.3055
+Average ANGLE: 6,137.1929
+Average DIHED: 6,546.4652
+Average IMPRP: 384.2004
+Average ELECT: -22,332.6443
+Average VDW: -2,622.363
+###############################
+
+Total run 1510 frames from ligand.log.
+Average BOND: 51.0231
+Average ANGLE: 121.4319
+Average DIHED: 114.1337
+Average IMPRP: 6.7174
+Average ELECT: -998.8739
+Average VDW: 0.8557
+###############################
+
+delta E(internal): 0
+delta E(electrostatic) + deltaG(sol): 3.8739
+delta E(VDW): -39.5185
+delta G binding: -35.6446  +/-  0.2254 (kcal/mol)
